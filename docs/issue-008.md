@@ -1,4 +1,4 @@
-# 《酝酿》第 8 期（v3 草稿）
+# 《酝酿》第 8 期：连涨两周，反转还是没来
 
 **2026 年 11 月 27 日（周五）**
 
@@ -60,7 +60,7 @@
 
 ### 5. 美国拟对华加征 20% 关税，农业又坐上谈判桌
 
-**来源：[路透社](https://www.reuters.com/world/china/us-proposes-new-tariffs-14-trading-partners-fight-excess-factory-capacity-2026-11-25/)，2026 年 11 月 25 日；彭博社（经 11 月 26 日运粮交接单） 约 2 分钟读完**
+**来源：[路透社](https://www.reuters.com/world/china/us-proposes-new-tariffs-14-trading-partners-fight-excess-factory-capacity-2026-11-25/)，2026 年 11 月 25 日；彭博社（经 11 月 26 日核对） 约 2 分钟读完**
 
 美国贸易代表办公室 11 月 25 日公布 301"产能过剩"调查结果，拟对包括中国在内的 14 个经济体加征关税：对华拟加征最高 **20%**，叠加特朗普首个任期内约 25% 的既有关税；彭博引述美方官员称，若中美谈判无法充分解决问题，税率考虑翻倍至 **40%**。新关税须经公众评议与听证，实施或推至 2027 年 1 月。同周另一边：中美贸易理事会（Board of Trade）下新设的农业工作组举行首次会议；特朗普预告将宣布一项涉及大豆采购的贸易协议。中国商务部 11 月 26 日回应坚决反对，保留采取必要措施的权利。
 
@@ -127,7 +127,7 @@ Mosseri 换 AI 工具从不重来：他把记忆存成一个叫 Custodian 的共
 5. 观点网《猪价刷新近十年最低价 前三季度 25 家 A 股猪企合计亏损超 244 亿元》（一级），2026 年 11 月 23 日——https://my.guandian.hk/article/20261123/10073163.html
 6. Morningstar《Evonik CEO Says BASF Ending Takeover Pursuit Removes Source of Uncertainty》（一级，道琼斯通讯社），2026 年 11 月 20 日——https://www.morningstar.com/news/dow-jones/20261120651/evonik-ceo-says-basf-ending-takeover-pursuit-removes-source-of-uncertainty
 7. 路透社《US proposes new tariffs on 14 trading partners to fight excess factory capacity》（一级），2026 年 11 月 25 日——https://www.reuters.com/world/china/us-proposes-new-tariffs-14-trading-partners-fight-excess-factory-capacity-2026-11-25/
-8. 彭博社《美国拟以产能过剩为由对中国等经济体加征新关税》（一级；彭博域名按策略不可直读，内容经 11 月 26 日运粮交接单核对，"翻倍至 40%"为彭博引述美方官员）——https://www.bloomberg.com/news/articles/2026-11-25/us-targets-china-eu-with-new-tariffs-after-overcapacity-probe
+8. 彭博社《美国拟以产能过剩为由对中国等经济体加征新关税》（一级；彭博域名按策略不可直读，内容经 11 月 26 日核对，"翻倍至 40%"为彭博引述美方官员）——https://www.bloomberg.com/news/articles/2026-11-25/us-targets-china-eu-with-new-tariffs-after-overcapacity-probe
 9. ECA Academy《Supplier Qualification and Oversight in an FDA Warning Letter》（二级，转述 FDA 警告信原文并附 FDA 原文链接），2026 年 11 月 18 日——https://www.gmp-compliance.org/gmp-news/supplier-qualification-and-oversight-in-an-fda-warning-letter
 10. Hubris《The Central Bank of AI Has a Key-Man Problem》（一级，Substack），2026 年 11 月 25 日——https://open.substack.com/pub/hubris2025/p/the-central-bank-of-ai-has-a-key
 11. Marina Mogilko《Head of Instagram Reveals How the Top 1% Actually Work With AI》（一级，播客访谈逐字稿），2026 年 11 月 17 日——https://marinamogilko.co/episode/CN8c1edTCew/

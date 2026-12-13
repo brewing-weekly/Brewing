@@ -1,4 +1,4 @@
-# 《酝酿》第 9 期（v2 草稿）
+# 《酝酿》第 9 期：都在给'以后'定价
 
 **2026 年 12 月 4 日（周五）**
 
@@ -128,7 +128,7 @@
 6. GSM《美国贸易代表办公室正式提议对 14 个经济体加征关税》（一级，USTR 11 月 25 日新闻稿），2026 年 11 月 25 日——https://groupstarmedia.com/article/d20261125-gap0750-ustr301b1.html
 7. 中央广播电台《美方 301 调查报告出炉》（一级，行政院台美经贸工作小组新闻稿；"1 月 5 日—1 月 10 日挂钩"为学者分析），2026 年 11 月 26 日——https://www.rti.org.tw/news?uid=3&pid=1053748
 8. 慧通数据《2026 年 12 月 2 日国内饲料原料与养殖行情午间汇总》（二级，行情数据汇总；海关数据经转述），2026 年 12 月 2 日——https://www.sohu.com/a/1109381235_122014422
-9. 水滴农厂微信文章《天然高倍甜味蛋白 Brazzein 生产进化史》（一级，微信公众号原文；VM 直连被拦截，内容经 12 月 1 日 Mac 端全文读取核对）——https://mp.weixin.qq.com/s/ObUlJwGlZF9TPvKJKFujyw
+9. 水滴农厂微信文章《天然高倍甜味蛋白 Brazzein 生产进化史》（一级，微信公众号原文；内容经 12 月 1 日全文读取核对）——https://mp.weixin.qq.com/s/ObUlJwGlZF9TPvKJKFujyw
 10. 美国 FDA《GRAS Notice (GRN) 1295 Agency Response Letter》（一级，FDA 正式回函），2026 年 6 月 23 日——https://www.fda.gov/media/193723/download?attachment
 11. AgFunderNews《Sweet protein market heats up as UnSugar enters brazzein arena》（一级），2026 年 12 月 1 日——https://agfundernews.com/in-progress-sweet-protein-market-heats-up-as-unsugar-secures-fda-no-questions-letter-for-brazzein
 12. 联合新闻网《黄仁勋参院前证词全文》（一级，参议院银行委员会书面证词全文转载），2026 年 12 月 3 日——https://udn.com/news/story/125066/9917562
